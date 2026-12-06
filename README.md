@@ -16,9 +16,9 @@ Here are some ideas to get you started:
 -->
 
 Hi there. I'm Yena.
-I'm currently living in Osaka.
+I'm currently living in Osaka and working as a software engineer. 
 
-This my tech blogs
+Check out my tech blog!
 - [https://ja.kariunote.com/](https://ja.kariunote.com/)
 - [qiita](https://qiita.com/kariu)
 
